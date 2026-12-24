@@ -1,9 +1,9 @@
 <pre>
  ╔══[ V.06 ]═══════════════════════════════════════════════════════════════════════════════════════════════════════[ X ]══╗ 
-    _____ _____ _____ _____ __    _____ _____ _____ 
-   | __  |   __|   __|__   |  |  |   __|   __|   __|   [+--] 💬 XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
-   |    -|   __|   __|   __|  |__|   __|__   |__   |   [|  ] 💬 XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
-   |__|__|_____|_____|_____|_____|_____|_____|_____|   [+--] 💬 XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+     _____ _____ _____ _____ __    _____ _____ _____ 
+    | __  |   __|   __|__   |  |  |   __|   __|   __|   [+--] 💬 XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+    |    -|   __|   __|   __|  |__|   __|__   |__   |   [|  ] 💬 XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+    |__|__|_____|_____|_____|_____|_____|_____|_____|   [+--] 💬 XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 
  ╚══════════════════════════════════════════════════════════════════════════════════════════════════[ WWW.REEZLESS.COM ]══╝ 
 </pre>
